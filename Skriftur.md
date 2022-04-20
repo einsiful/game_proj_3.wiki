@@ -1,2 +1,2 @@
 Hérna er tengill inná allar skriftur
-[Hér](ll)
+[Hér](https://github.com/einsiful/game_proj_3)
